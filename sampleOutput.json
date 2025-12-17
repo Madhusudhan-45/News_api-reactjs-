@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "totalResults": 14,
+  "articles": [
+    {
+      "source": { "id": "die-zeit", "name": "Die Zeit" },
+      "author": "dpa",
+      "title": "Regionale Daten: Wo Trumps Zölle am meisten schmerzen - und wo nicht",
+      "description": "Hier finden Sie Informationen zu dem Thema „Regionale Daten“...",
+      "url": "https://www.zeit.de/news/2025-12/08/wo-trumps-zoelle-am-meisten-schmerzen-und-wo-nicht",
+      "urlToImage": "https://img.zeit.de/news/2025-12/08/wo-trumps-zoelle-am-meisten-schmerzen-und-wo-nicht-image-group/wide__1300x731",
+      "publishedAt": "2025-12-08T12:39:15+00:00",
+      "content": "Salzgitter leidet von allen Städten..."
+    },
+    {
+      "source": { "id": "cbs-news", "name": "CBS News" },
+      "author": "Melissa Quinn",
+      "title": "Supreme Court to hear major test of presidential power today",
+      "description": "President Trump's efforts to reshape the executive branch...",
+      "url": "https://www.cbsnews.com/news/supreme-court-trump-v-slaughter-ftc-commissioner-firing-humphreys-executor/",
+      "urlToImage": "https://assets1.cbsnewsstatic.com/hub/i/r/.../gettyimages.jpg",
+      "publishedAt": "2025-12-08T12:22:39+00:00",
+      "content": "Washington — President Trump's efforts..."
+    },
+    {
+      "source": { "id": "cbc-news", "name": "CBC News" },
+      "author": "CBC News",
+      "title": "Ukraine's Zelenskyy to meet with EU, NATO leaders after Trump criticism",
+      "description": "Ukraine President Volodymyr Zelenskyy is set to meet...",
+      "url": "http://www.cbc.ca/news/world/ukraine-zelenskyy-london-brussels-talks-9.7006690",
+      "urlToImage": "https://i.cbc.ca/.../default.jpg",
+      "publishedAt": "2025-12-08T12:07:22Z",
+      "content": "Ukraine President Volodymyr Zelenskyy..."
+    },
+    {
+      "source": { "id": "bloomberg", "name": "Bloomberg" },
+      "author": "Erika D. Smith",
+      "title": "Using SNAP as Leverage Was a Bad Idea the First Time",
+      "description": "During this fall’s government shutdown...",
+      "url": "https://www.bloomberg.com/opinion/articles/2025-12-08/using-snap-as-leverage-was-a-bad-idea-the-first-time",
+      "urlToImage": "https://assets.bwbx.io/images/.../1200x800.jpg",
+      "publishedAt": "2025-12-08T12:00:04+00:00",
+      "content": "During this fall’s government shutdown..."
+    },
+    {
+      "source": { "id": "le-monde", "name": "Le Monde" },
+      "author": "Philippe Ricard",
+      "title": "Europeans stunned and challenged by new US security strategy",
+      "description": "The Trump administration took the extraordinary step...",
+      "url": "https://www.lemonde.fr/en/international/article/2025/12/08/europeans-stunned-and-challenged-by-new-us-security-strategy_6748270_4.html",
+      "urlToImage": "https://img.lemde.fr/.../image.jpg",
+      "publishedAt": "2025-12-08T11:51:43Z",
+      "content": "British Prime Minister Keir Starmer..."
+    },
+    {
+      "source": { "id": "the-hill", "name": "The Hill" },
+      "author": "Jared Gans",
+      "title": "Health care fight heads to fever pitch",
+      "description": "Supreme Court hears case on presidential power...",
+      "url": "https://thehill.com/newsletters/morning-report/5638316-health-care-subsidies-battle/",
+      "urlToImage": "https://thehill.com/.../TOP-Johnson.jpg",
+      "publishedAt": "2025-12-08T11:42:44Z",
+      "content": "Morning Report is The Hill’s a.m. newsletter..."
+    },
+    {
+      "source": { "id": "el-mundo", "name": "El Mundo" },
+      "author": null,
+      "title": "Costa responde a los ataques de Trump a la UE",
+      "description": "La Unión Europea ha respondido...",
+      "url": "https://www.elmundo.es/internacional/2025/12/08/6936b165e4d4d844748b4570.html",
+      "urlToImage": "https://phantom-elmundo.uecdn.es/.../imagen.jpg",
+      "publishedAt": "2025-12-08T11:12:39Z",
+      "content": "La Unión Europea ha respondido..."
+    },
+    {
+      "source": { "id": "cnn", "name": "CNN" },
+      "author": "Andrew Kaczynski",
+      "title": "Hegseth in 2016 warned of Trump issuing unlawful military orders",
+      "description": "Pete Hegseth warned service members...",
+      "url": "https://www.cnn.com/2025/12/08/politics/hegseth-trump-warned-unlawful-orders-kfile",
+      "urlToImage": "https://media.cnn.com/.../image.jpg",
+      "publishedAt": "2025-12-08T11:00:58Z",
+      "content": "In 2016, as presidential candidate Trump..."
+    },
+    {
+      "source": { "id": "the-hill", "name": "The Hill" },
+      "author": "Alexander Bolton",
+      "title": "Republicans look to Trump to quell conservative rebellion",
+      "description": "Senate GOP hopes Trump will intervene...",
+      "url": "https://thehill.com/homenews/senate/5636462-republicans-trump-conservative-rebellion-senate-spending-bills-earmarks/",
+      "urlToImage": "https://thehill.com/.../trumpdonald.jpg",
+      "publishedAt": "2025-12-08T11:00:00Z",
+      "content": "Senate Republican leaders are hoping..."
+    },
+    {
+      "source": { "id": "the-hill", "name": "The Hill" },
+      "author": "Ella Lee",
+      "title": "Supreme Court to weigh Trump’s firing of FTC commissioner",
+      "description": "The future of independent agencies heads to the court...",
+      "url": "https://thehill.com/regulation/court-battles/5636278-trump-supreme-court-ftc-firing/",
+      "urlToImage": "https://thehill.com/.../Independent-agencies.jpg",
+      "publishedAt": "2025-12-08T11:00:00Z",
+      "content": "The future of independent agencies..."
+    },
+    {
+      "source": { "id": "the-hill", "name": "The Hill" },
+      "author": "Judy Kurtz",
+      "title": "KISS, Stallone among Trump-hosted Kennedy Center Honors recipients",
+      "description": "Trump hosts historic Kennedy Center event...",
+      "url": "https://thehill.com/blogs/in-the-know/5638294-donald-trump-kennedy-center-honors/",
+      "urlToImage": "https://thehill.com/.../trumpmelania.jpg",
+      "publishedAt": "2025-12-08T10:42:31Z",
+      "content": "It had the look of a traditional ceremony..."
+    },
+    {
+      "source": { "id": "der-tagesspiegel", "name": "Der Tagesspiegel" },
+      "author": "Der Tagesspiegel",
+      "title": "Wo Trumps Zölle am meisten schmerzen - und wo nicht",
+      "description": "Das Ifo-Institut hat die Folgen berechnet...",
+      "url": "https://www.tagesspiegel.de/wirtschaft/regionale-daten-wo-trumps-zolle-am-meisten-schmerzen-und-wo-nicht-15029677.html",
+      "urlToImage": "https://www.tagesspiegel.de/images/.../us-prasident-trump.jpg",
+      "publishedAt": "2025-12-08T10:34:20+00:00",
+      "content": "Salzgitter leidet von allen Städten..."
+    },
+    {
+      "source": { "id": "crypto-coins-news", "name": "Crypto Coins News" },
+      "author": null,
+      "title": "Trump’s New Security Strategy Silent on Crypto",
+      "description": "Trump's national security strategy excludes crypto...",
+      "url": "https://www.ccn.com/news/crypto/donald-trumps-security-strategy-silent-crypto-industry-worried/",
+      "urlToImage": "https://www.ccn.com/.../trump-crypto.jpg",
+      "publishedAt": "2025-12-08T10:32:16Z",
+      "content": "Key Takeaways: Trump's strategy excludes crypto..."
+    },
+    {
+      "source": { "id": "google-news", "name": "Google News" },
+      "author": null,
+      "title": "In landmark case, Supreme Court to rule on Trump's bid to control agencies",
+      "description": "ABC News coverage...",
+      "url": "https://admin.google.com/ServiceNotAllowed",
+      "urlToImage": null,
+      "publishedAt": "2025-12-08T10:11:45+00:00",
+      "content": "We are sorry, but you do not have access to Google News..."
+    }
+  ]
+}
